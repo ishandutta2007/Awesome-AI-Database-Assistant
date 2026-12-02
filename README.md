@@ -1,14 +1,10 @@
-# Awesome-AI-Database-Assistant
-
 # Awesome AI Database Assistant [![Awesome](https://awesome.re)](https://awesome.re)
 
+> **A curated directory of the best open-source and SaaS AI database assistants, Text-to-SQL engines, AI SQL generators, Generative BI (GenBI) tools, database MCP servers, and PostgreSQL AI extensions.**
 
+Whether you are looking to **chat with your database in plain English**, automate **SQL query generation and optimization**, connect **LLM agents to PostgreSQL, MySQL, MongoDB, or Snowflake via MCP**, or deploy **open-weights Text-to-SQL models**, this list brings together the top tools in the ecosystem.
 
-Top AI Database Assistant (Opensource) 🌟 Star if you like it! 🌟
-
-
-
-A curated list of the best open-source AI database assistants, Text-to-SQL & Generative BI (GenBI) engines, AI-powered SQL clients & database IDEs, database MCP servers for AI agents, query optimization & schema design copilots, open-weights SQL foundation models, and commercial SaaS AI database platforms.
+🌟 **Star this repository** if you find it useful! 🌟
 
 
 
@@ -167,3 +163,13 @@ A curated list of the best open-source AI database assistants, Text-to-SQL & Gen
 * [GitHub Copilot (with Database & SQL Extensions)](https://github.com) - AI pair programmer supporting inline SQL generation, ORM migrations, and live schema awareness inside VS Code and JetBrains DataGrip.
 
 * [Snowflake Copilot](https://snowflake.com) - LLM-powered assistant embedded in Snowflake Snowsight that translates natural-language questions into SQL and suggests query refinements.
+
+---
+
+## Contributing
+
+Contributions are welcome! If you know of an open-source AI database assistant, Text-to-SQL engine, database MCP server, or AI SQL client that should be listed, please open a pull request or issue.
+
+## License
+
+This repository is licensed under the [CC0 1.0 Universal](https://creativecommons.org/publicdomain/zero/1.0/) license.
